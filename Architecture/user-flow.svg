@@ -1,0 +1,43 @@
+<svg width="700" height="750" viewBox="0 0 700 750" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>End to end user flow for the ERM VDR AI Intelligence Platform</title>
+<desc>Six steps from connecting a data room through ingestion, risk scanning, findings synthesis, consultant validation with a loop back for corrections, and export to the due diligence report.</desc>
+<defs>
+<marker id="arrow3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="700" height="750" fill="#FFFFFF"/>
+
+<rect x="60" y="40" width="480" height="64" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+<text x="300" y="64" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#3C3489">1. Consultant connects the VDR folder</text>
+<text x="300" y="84" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#534AB7">One-click SharePoint connection</text>
+<line x1="300" y1="104" x2="300" y2="152" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow3)"/>
+
+<rect x="60" y="154" width="480" height="64" rx="8" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/>
+<text x="300" y="178" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#633806">2. Documents ingested and categorized</text>
+<text x="300" y="198" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#854F0B">Against the firm's due diligence taxonomy</text>
+<line x1="300" y1="218" x2="300" y2="266" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow3)"/>
+
+<rect x="60" y="268" width="480" height="64" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="300" y="292" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#085041">3. Risk scan flags potential issues</text>
+<text x="300" y="312" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0F6E56">Expired permits, incidents, vulnerabilities</text>
+<line x1="300" y1="332" x2="300" y2="380" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow3)"/>
+
+<rect x="60" y="382" width="480" height="64" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+<text x="300" y="406" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#085041">4. AI synthesizes findings</text>
+<text x="300" y="426" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0F6E56">Grounded in the historical report library</text>
+<line x1="300" y1="446" x2="300" y2="494" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow3)"/>
+
+<rect x="60" y="496" width="480" height="64" rx="8" fill="#FAECE7" stroke="#993C1D" stroke-width="1"/>
+<text x="300" y="520" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#712B13">5. Consultant reviews and validates</text>
+<text x="300" y="540" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#993C1D">Unskippable, even under deal time pressure</text>
+<line x1="300" y1="560" x2="300" y2="608" stroke="#5F5E5A" stroke-width="1.5" marker-end="url(#arrow3)"/>
+
+<rect x="60" y="610" width="480" height="64" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="1"/>
+<text x="300" y="634" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="500" fill="#0C447C">6. Validated finding exported to the report</text>
+<text x="300" y="654" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#185FA5">Only reachable once step 5 is complete</text>
+
+<path d="M540 528 L610 528 L610 414 L540 414" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arrow3)"/>
+<text x="615" y="470" font-family="sans-serif" font-size="14" fill="#5F5E5A" text-anchor="middle">&#8635;</text>
+<text x="300" y="712" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F5E5A">Dashed loop returns a corrected finding to synthesis for re-validation</text>
+</svg>
